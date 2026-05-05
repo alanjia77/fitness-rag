@@ -21,3 +21,5 @@ __pycache__/
 # ide
 .idea/
 .vscode/
+chroma_db/
+chromadb/
