@@ -1,0 +1,23 @@
+# environment
+.venv/
+venv/
+.env
+
+# data (too large for github, regeneratable)
+data/chromadb/
+data/chroma_db/
+data/xml/
+data/raw/
+
+# keep processed papers for reproducibility (optional)
+# data/processed/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# ide
+.idea/
+.vscode/
